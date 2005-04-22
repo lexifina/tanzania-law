@@ -1,0 +1,9 @@
+# 59B. Mkurugenzi wa Mashtaka.
+(1) Kutakuwa na Mkurugenzi wa Mashtaka ambaye atateuliwa na Rais, kutoka miongoni mwa watu wenye sifa zilizoainishwa katika ibara ndogo ya (2) ya ibara ya 59 na amekuwa na sifa hizo mfululizo kwa muda usiopungua miaka kumi.
+(2) Mkurugenzi wa Mashtaka atakuwa na uwezo wa kufungua, kuendesha na kusimamia mashtaka yote nchini.
+(3) Mamlaka ya Mkurugenzi wa Mashtaka kwa mujibu wa ibara ndogo ya (2) yaweza kutekelezwa na yeye mwenyewe au kwa maelekezo yake na maofisa waliopo chini yake, au wengineo wanaotekeleza kazi hizo kwa maelekezo yake.
+(4) Katika kutekeleza mamlaka yake, Mkurugenzi wa Mashtaka atakuwa huru, hataingiliwa na mtu yeyote au na mamlaka yoyote na atazingatia mambo yafuatayo -
+(a) nia ya kutenda haki;
+(b) kuzuia matumizi mabaya ya taratibu za utoaji haki; na
+(c) maslahi ya umma.
+(5) Mkurugenzi wa Mashtaka atatekeleza mamlaka yake kama ilivyoelekezwa katika sheria yoyote iliyotungwa au itakayotungwa na Bunge.

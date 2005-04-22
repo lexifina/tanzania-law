@@ -1,0 +1,4 @@
+# 120A. Utaratibu wa kushughulikia nidhamu ya Majaji wa Rufani.
+(1) Utaratibu wa kushughulikia nidhamu ya Majaji wa Rufani kwa makosa mbali na yale yaliyoainishwa katika ibara ndogo ya (2) utakuwa kama utakavyoelekezwa na Sheria itakayotungwa na Bunge.
+(2) Jaji wa Rufani aweza kuondolewa katika madaraka ya kazi ya Jaji wa Rufani kwa sababu ya kushindwa kutekeleza kazi zake (ama kutokana na maradhi au sababu nyingine yoyote) au kwa sababu ya tabia mbaya, na hataweza kuondolewa kazini ila kwa mujibu wa masharti ya utaratibu unaofanana na ule uliowekwa kwa ajili ya kumwondoa kazini Jaji wa Mahakama Kuu kama ilivyoelezwa katika ibara ndogo ya (2) na ya (3) ya ibara ya 110A ya Katiba hii, na kwa ajili hiyo masharti ya ibara ndogo ya (4) ya ibara hiyo ya 110A yatatumika kwa Jaji wa Rufani kwa namna ile ile yanavyotumika kwa Jaji wa Mahakama Kuu.
+(3) Masharti ya ibara hii yatatumika bila ya kuathiri masharti ya ibara ndogo ya (5) ya ibara ya 118 ya Katiba hii.
