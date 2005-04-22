@@ -173,3 +173,5 @@ One file per article; the margin references to amending Acts are left out.
 | First Schedule | [sch-1.md](sch-1.md) |
 | Second Schedule | [sch-2.md](sch-2.md) |
 | Chapters and parts | [structure.md](structure.md) |
+
+- `notes.json`: the 295 margin notes of the official Revised Edition (Cap. 2, 2005) naming the amending Act beside each article (e.g. "Act No.15 of 1984 Art.6"), written by `tools/constitution/margin_notes.py`.
