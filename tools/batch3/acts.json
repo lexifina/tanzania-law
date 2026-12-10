@@ -93,6 +93,6 @@
   "Left out of part 61-batch3: the Land Acquisition Act, Inquests Act, Oil and Gas Revenues Management Act, Corporal Punishment Act, whose TanzLII History names the 2023 Revised Edition (31 December 2023) without a TanzLII version of it, so their newest TanzLII text (2019) is not today's."
  ],
  "ai_use": [
-  "Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the Tanzania configuration and scripts and chose the acts. No model wrote, summarised or transformed legal text: parse.py, constitution.py and the shared peachjam.py are deterministic code."
+  "An AI model wrote the Tanzania configuration and scripts and chose the acts. No model wrote, summarised or transformed legal text: parse.py, constitution.py and the shared peachjam.py are deterministic code."
  ]
 }
